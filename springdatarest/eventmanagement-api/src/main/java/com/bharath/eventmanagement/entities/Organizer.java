@@ -2,7 +2,6 @@ package com.bharath.eventmanagement.entities;
 
 import java.util.Objects;
 import java.util.Set;
-
 import javax.persistence.Entity;
 import javax.persistence.OneToMany;
 
@@ -43,5 +42,4 @@ public class Organizer extends AbstractEntity {
 	public Long getResourceId() {
 		return this.id;
 	}
-
 }

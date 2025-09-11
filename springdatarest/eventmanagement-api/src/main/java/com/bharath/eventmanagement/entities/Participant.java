@@ -1,7 +1,6 @@
 package com.bharath.eventmanagement.entities;
 
 import java.util.Objects;
-
 import javax.persistence.Column;
 import javax.persistence.Entity;
 import javax.persistence.FetchType;
@@ -13,9 +12,12 @@ public class Participant extends AbstractEntity {
 
 	@Column(nullable = false)
 	private String name;
+
 	@Column(nullable = false)
 	private String email;
+
 	private Boolean checkedIn;
+
 	@ManyToOne(fetch = FetchType.EAGER)
 	@JoinColumn(referencedColumnName = "ID", nullable = false, updatable = false)
 	private Event event;
@@ -65,5 +67,4 @@ public class Participant extends AbstractEntity {
 	public Long getResourceId() {
 		return this.id;
 	}
-
 }
