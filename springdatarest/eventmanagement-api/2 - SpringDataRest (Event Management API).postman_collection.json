@@ -1,0 +1,1563 @@
+{
+	"info": {
+		"_postman_id": "cc5f23af-8031-4947-a798-3ba8510c6ce5",
+		"name": "2 - SpringDataRest (Event Management API)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44589713"
+	},
+	"item": [
+		{
+			"name": "1- Create Organiser",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\" : \"Hombale Films\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/organizers",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"organizers"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "1- Create Organiser",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\" : \"Hombale Films\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/organizers",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"organizers"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Location",
+							"value": "http://localhost:8080/organizers/1"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 07:55:23 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T07:55:23.091389Z\",\n    \"name\": \"Hombale Films\",\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/organizers/1\"\n        },\n        \"organizer\": {\n            \"href\": \"http://localhost:8080/organizers/1\"\n        },\n        \"events\": {\n            \"href\": \"http://localhost:8080/organizers/1/events\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "2 - Create Event with Venue",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\" : \"KGF 3\",\r\n  \"description\": \"Blockbuster movie\",\r\n  \"startTime\" : \"2025-09-14T14:00:00Z\",\r\n  \"endTime\" : \"2025-09-14T17:00:00Z\",\r\n  \"zoneId\" : \"US/Central\",\r\n  \"organizer\" : \"/organizers/1\",\r\n  \"venue\" : {\r\n    \"name\" : \"Rangashankara\",\r\n    \"streetAddress\" : \"No. 56\",\r\n    \"streetAddress2\" : \"12th Main, J.P. Nagar\",\r\n    \"city\" : \"Bangalore\",\r\n    \"state\" : \"Karnataka\",\r\n    \"country\" : \"India\",\r\n    \"postalCode\" : \"560001\"\r\n  }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/events",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "2 - Create Event with Venue",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\" : \"KGF 3\",\r\n  \"description\": \"Blockbuster movie\",\r\n  \"startTime\" : \"2025-09-14T14:00:00Z\",\r\n  \"endTime\" : \"2025-09-14T17:00:00Z\",\r\n  \"zoneId\" : \"US/Central\",\r\n  \"organizer\" : \"/organizers/1\",\r\n  \"venue\" : {\r\n    \"name\" : \"Rangashankara\",\r\n    \"streetAddress\" : \"No. 56\",\r\n    \"streetAddress2\" : \"12th Main, J.P. Nagar\",\r\n    \"city\" : \"Bangalore\",\r\n    \"state\" : \"Karnataka\",\r\n    \"country\" : \"India\",\r\n    \"postalCode\" : \"560001\"\r\n  }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/events",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Location",
+							"value": "http://localhost:8080/events/1"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 07:55:32 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T07:55:32.772384Z\",\n    \"name\": \"KGF 3\",\n    \"description\": \"Blockbuster movie\",\n    \"startTime\": \"2025-09-14T14:00:00Z\",\n    \"endTime\": \"2025-09-14T17:00:00Z\",\n    \"zoneId\": \"US/Central\",\n    \"started\": null,\n    \"venue\": {\n        \"created\": \"2025-09-12T07:55:32.763378500Z\",\n        \"name\": \"Rangashankara\",\n        \"streetAddress\": \"No. 56\",\n        \"streetAddress2\": \"12th Main, J.P. Nagar\",\n        \"city\": \"Bangalore\",\n        \"state\": \"Karnataka\",\n        \"country\": \"India\",\n        \"postalCode\": \"560001\"\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"organizer\": {\n            \"href\": \"http://localhost:8080/events/1/organizer\"\n        },\n        \"participants\": {\n            \"href\": \"http://localhost:8080/events/1/participants\"\n        }\n    }\n}"
+				},
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\" : \"Coolie\",\r\n  \"description\": \"Blockbuster movie 2\",\r\n  \"startTime\" : \"2025-09-14T14:00:00Z\",\r\n  \"endTime\" : \"2025-09-14T17:00:00Z\",\r\n  \"zoneId\" : \"US/Central\",\r\n  \"organizer\" : \"/organizers/1\",\r\n  \"venue\" : {\r\n    \"name\" : \"PVR IMAX\",\r\n    \"streetAddress\" : \"No. 56\",\r\n    \"streetAddress2\" : \"12th Main, J.P. Nagar\",\r\n    \"city\" : \"Bangalore\",\r\n    \"state\" : \"Karnataka\",\r\n    \"country\" : \"India\",\r\n    \"postalCode\" : \"560001\"\r\n  }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/events",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Location",
+							"value": "http://localhost:8080/events/3"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 08:23:35 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T08:23:35.423185300Z\",\n    \"name\": \"Coolie\",\n    \"description\": \"Blockbuster movie 2\",\n    \"startTime\": \"2025-09-14T14:00:00Z\",\n    \"endTime\": \"2025-09-14T17:00:00Z\",\n    \"zoneId\": \"US/Central\",\n    \"started\": null,\n    \"venue\": {\n        \"created\": \"2025-09-12T08:23:35.423185300Z\",\n        \"name\": \"PVR IMAX\",\n        \"streetAddress\": \"No. 56\",\n        \"streetAddress2\": \"12th Main, J.P. Nagar\",\n        \"city\": \"Bangalore\",\n        \"state\": \"Karnataka\",\n        \"country\": \"India\",\n        \"postalCode\": \"560001\"\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/3\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/events/3\"\n        },\n        \"organizer\": {\n            \"href\": \"http://localhost:8080/events/3/organizer\"\n        },\n        \"participants\": {\n            \"href\": \"http://localhost:8080/events/3/participants\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "3 - Create Participants",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\" : \"John Wick\",\r\n  \"email\" : \"johnwick@yahoo.com\",\r\n  \"event\" : \"/events/1\",\r\n  \"checkedIn\":\"false\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/participants",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"participants"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "3 - Create Participants",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\" : \"John Wick\",\r\n  \"email\" : \"johnwick@yahoo.com\",\r\n  \"event\" : \"/events/1\",\r\n  \"checkedIn\":\"false\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/participants",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"participants"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Location",
+							"value": "http://localhost:8080/participants/1"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 08:01:59 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T08:01:59.182156800Z\",\n    \"name\": \"John Wick\",\n    \"email\": \"johnwick@yahoo.com\",\n    \"checkedIn\": false,\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/participants/1\"\n        },\n        \"participant\": {\n            \"href\": \"http://localhost:8080/participants/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/participants/1/event\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "4 - Update an Event",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\" : \"Jailer 2\",\r\n  \"description\": \"Ultra Blockbuster movie\",\r\n  \"startTime\" : \"2026-09-14T14:00:00Z\",\r\n  \"endTime\" : \"2026-09-14T17:00:00Z\",\r\n  \"zoneId\" : \"US/Central\",\r\n  \"organizer\" : \"/organizers/1\",\r\n  \"venue\" : {\r\n    \"name\" : \"Rangashankara AC\",\r\n    \"streetAddress\" : \"No. 56\",\r\n    \"streetAddress2\" : \"12th Main, J.P. Nagar\",\r\n    \"city\" : \"Bangalore\",\r\n    \"state\" : \"Karnataka\",\r\n    \"country\" : \"India\",\r\n    \"postalCode\" : \"560001\"\r\n  }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/events/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "4 - Update an Event",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\" : \"Jailer 2\",\r\n  \"description\": \"Ultra Blockbuster movie\",\r\n  \"startTime\" : \"2026-09-14T14:00:00Z\",\r\n  \"endTime\" : \"2026-09-14T17:00:00Z\",\r\n  \"zoneId\" : \"US/Central\",\r\n  \"organizer\" : \"/organizers/1\",\r\n  \"venue\" : {\r\n    \"name\" : \"Rangashankara AC\",\r\n    \"streetAddress\" : \"No. 56\",\r\n    \"streetAddress2\" : \"12th Main, J.P. Nagar\",\r\n    \"city\" : \"Bangalore\",\r\n    \"state\" : \"Karnataka\",\r\n    \"country\" : \"India\",\r\n    \"postalCode\" : \"560001\"\r\n  }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/events/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Location",
+							"value": "http://localhost:8080/events/1"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 08:16:54 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T07:55:32.772384Z\",\n    \"name\": \"Jailer 2\",\n    \"description\": \"Ultra Blockbuster movie\",\n    \"startTime\": \"2026-09-14T14:00:00Z\",\n    \"endTime\": \"2026-09-14T17:00:00Z\",\n    \"zoneId\": \"US/Central\",\n    \"started\": null,\n    \"venue\": {\n        \"created\": \"2025-09-12T08:16:54.189367Z\",\n        \"name\": \"Rangashankara AC\",\n        \"streetAddress\": \"No. 56\",\n        \"streetAddress2\": \"12th Main, J.P. Nagar\",\n        \"city\": \"Bangalore\",\n        \"state\": \"Karnataka\",\n        \"country\": \"India\",\n        \"postalCode\": \"560001\"\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"organizer\": {\n            \"href\": \"http://localhost:8080/events/1/organizer\"\n        },\n        \"participants\": {\n            \"href\": \"http://localhost:8080/events/1/participants\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "5 - Delete an Event",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/3",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"3"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "5 - Delete an Event",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"3"
+							]
+						}
+					},
+					"status": "No Content",
+					"code": 204,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 08:25:12 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": null
+				}
+			]
+		},
+		{
+			"name": "6 - Get Event by Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "6 - Get Event by Id",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 08:54:40 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T07:55:32.772384Z\",\n    \"name\": \"Jailer 2\",\n    \"description\": \"Ultra Blockbuster movie\",\n    \"startTime\": \"2026-09-14T19:30:00+05:30\",\n    \"endTime\": \"2026-09-14T22:30:00+05:30\",\n    \"zoneId\": \"US/Central\",\n    \"started\": null,\n    \"venue\": {\n        \"created\": \"2025-09-12T08:16:54.189367Z\",\n        \"name\": \"Rangashankara AC\",\n        \"streetAddress\": \"No. 56\",\n        \"streetAddress2\": \"12th Main, J.P. Nagar\",\n        \"city\": \"Bangalore\",\n        \"state\": \"Karnataka\",\n        \"country\": \"India\",\n        \"postalCode\": \"560001\",\n        \"resourceId\": 5\n    },\n    \"resourceId\": 1,\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"organizer\": {\n            \"href\": \"http://localhost:8080/events/1/organizer\"\n        },\n        \"participants\": {\n            \"href\": \"http://localhost:8080/events/1/participants\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "7 - Get all events - Default pagination settings",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "7 - Get all events - Default pagination settings",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 11:45:34 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"resourceId\": 2,\n                \"created\": \"2025-09-12T10:32:53.297700Z\",\n                \"name\": \"KGF 2\",\n                \"description\": \"KGF Franchise Movie\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:32:53.296699Z\",\n                    \"name\": \"Rangashankara\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 2\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/2\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/2{?projection}\",\n                        \"templated\": true\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/2/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/2/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 3,\n                \"created\": \"2025-09-12T10:33:07.400670Z\",\n                \"name\": \"KGF 3\",\n                \"description\": \"KGF Franchise Movie\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:33:07.400670Z\",\n                    \"name\": \"Miraj Cinemas\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 3\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/3\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/3{?projection}\",\n                        \"templated\": true\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/3/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/3/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 1,\n                \"created\": \"2025-09-12T10:32:37.481910Z\",\n                \"name\": \"KGF 1\",\n                \"description\": \"KGF Franchise Movie\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": true,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:32:37.471887Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 1\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/1{?projection}\",\n                        \"templated\": true\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/1/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/1/organizer\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events\"\n        },\n        \"profile\": {\n            \"href\": \"http://localhost:8080/profile/events\"\n        },\n        \"search\": {\n            \"href\": \"http://localhost:8080/events/search\"\n        }\n    },\n    \"page\": {\n        \"size\": 20,\n        \"totalElements\": 3,\n        \"totalPages\": 1,\n        \"number\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "8 - Get all events - Custom pagination settings",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events?page=1&size=10&sort=id,asc",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events"
+					],
+					"query": [
+						{
+							"key": "page",
+							"value": "1"
+						},
+						{
+							"key": "size",
+							"value": "10"
+						},
+						{
+							"key": "sort",
+							"value": "id,asc"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "page=0&size=10&sort=id,desc",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events?page=0&size=10&sort=id,desc",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "0"
+								},
+								{
+									"key": "size",
+									"value": "10"
+								},
+								{
+									"key": "sort",
+									"value": "id,desc"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 10:17:42 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"resourceId\": 14,\n                \"created\": \"2025-09-12T09:13:22.980324Z\",\n                \"name\": \"9\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:13:22.979323Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 17\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/14\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/14\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/14/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/14/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 13,\n                \"created\": \"2025-09-12T09:13:21.774324Z\",\n                \"name\": \"9\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:13:21.773325Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 16\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/13\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/13\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/13/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/13/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 12,\n                \"created\": \"2025-09-12T09:04:34.694985Z\",\n                \"name\": \"9\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:34.694011Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 15\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/12\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/12\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/12/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/12/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 11,\n                \"created\": \"2025-09-12T09:04:31.233480Z\",\n                \"name\": \"8\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:31.232789Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 14\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/11\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/11\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/11/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/11/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 10,\n                \"created\": \"2025-09-12T09:04:27.829894Z\",\n                \"name\": \"7\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:27.828895Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 13\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/10\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/10\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/10/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/10/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 9,\n                \"created\": \"2025-09-12T09:04:25.195812Z\",\n                \"name\": \"6\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:25.194809Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 12\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/9\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/9\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/9/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/9/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 8,\n                \"created\": \"2025-09-12T09:04:19.933433Z\",\n                \"name\": \"5\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:19.932434Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 11\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/8\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/8\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/8/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/8/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 7,\n                \"created\": \"2025-09-12T09:04:16.680039Z\",\n                \"name\": \"4\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:16.680039Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 10\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/7\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/7\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/7/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/7/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 6,\n                \"created\": \"2025-09-12T09:04:11.218351Z\",\n                \"name\": \"3\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:11.218351Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 9\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/6\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/6\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/6/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/6/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 5,\n                \"created\": \"2025-09-12T09:04:08.398845Z\",\n                \"name\": \"2\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:08.397847Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 8\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/5\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/5\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/5/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/5/organizer\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"first\": {\n            \"href\": \"http://localhost:8080/events?page=0&size=10&sort=id,desc\"\n        },\n        \"self\": {\n            \"href\": \"http://localhost:8080/events?page=0&size=10&sort=id,desc\"\n        },\n        \"next\": {\n            \"href\": \"http://localhost:8080/events?page=1&size=10&sort=id,desc\"\n        },\n        \"last\": {\n            \"href\": \"http://localhost:8080/events?page=1&size=10&sort=id,desc\"\n        },\n        \"profile\": {\n            \"href\": \"http://localhost:8080/profile/events\"\n        }\n    },\n    \"page\": {\n        \"size\": 10,\n        \"totalElements\": 12,\n        \"totalPages\": 2,\n        \"number\": 0\n    }\n}"
+				},
+				{
+					"name": "page=1&size=10&sort=id,desc",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events?page=1&size=10&sort=id,desc",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "size",
+									"value": "10"
+								},
+								{
+									"key": "sort",
+									"value": "id,desc"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 10:18:14 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"resourceId\": 4,\n                \"created\": \"2025-09-12T09:04:04.309391Z\",\n                \"name\": \"1\",\n                \"description\": \"Blockbuster movie 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T09:04:04.298388Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 7\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/4\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/4\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/4/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/4/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 1,\n                \"created\": \"2025-09-12T07:55:32.772384Z\",\n                \"name\": \"Jailer 2\",\n                \"description\": \"Ultra Blockbuster movie\",\n                \"startTime\": \"2026-09-14T19:30:00+05:30\",\n                \"endTime\": \"2026-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T08:16:54.189367Z\",\n                    \"name\": \"Rangashankara AC\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 5\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/1/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/1/organizer\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"first\": {\n            \"href\": \"http://localhost:8080/events?page=0&size=10&sort=id,desc\"\n        },\n        \"prev\": {\n            \"href\": \"http://localhost:8080/events?page=0&size=10&sort=id,desc\"\n        },\n        \"self\": {\n            \"href\": \"http://localhost:8080/events?page=1&size=10&sort=id,desc\"\n        },\n        \"last\": {\n            \"href\": \"http://localhost:8080/events?page=1&size=10&sort=id,desc\"\n        },\n        \"profile\": {\n            \"href\": \"http://localhost:8080/profile/events\"\n        }\n    },\n    \"page\": {\n        \"size\": 10,\n        \"totalElements\": 12,\n        \"totalPages\": 2,\n        \"number\": 1\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "9 - findByName",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/search/findByName?name=KGF 1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"search",
+						"findByName"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "KGF 1"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "9 - findByName",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/search/findByName?name=KGF 1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"search",
+								"findByName"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "KGF 1"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 10:41:02 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"resourceId\": 1,\n                \"created\": \"2025-09-12T10:32:37.481910Z\",\n                \"name\": \"KGF 1\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:32:37.471887Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 1\n                },\n                \"movie_description\": \"KGF First part\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/1/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/1/organizer\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/search/findByName?name=KGF%201\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "10 - findByDescriptionAndZoneId",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/search/findByDescriptionAndZoneId?description=KGF Franchise Movie&zoneId=US/Central",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"search",
+						"findByDescriptionAndZoneId"
+					],
+					"query": [
+						{
+							"key": "description",
+							"value": "KGF Franchise Movie"
+						},
+						{
+							"key": "zoneId",
+							"value": "US/Central"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "10 - findByDescriptionAndZoneId",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/search/findByDescriptionAndZoneId?description=KGF Franchise Movie&zoneId=US/Central",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"search",
+								"findByDescriptionAndZoneId"
+							],
+							"query": [
+								{
+									"key": "description",
+									"value": "KGF Franchise Movie"
+								},
+								{
+									"key": "zoneId",
+									"value": "US/Central"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 10:49:43 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"resourceId\": 1,\n                \"created\": \"2025-09-12T10:32:37.481910Z\",\n                \"name\": \"KGF 1\",\n                \"description\": \"KGF Franchise Movie\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:32:37.471887Z\",\n                    \"name\": \"PVR IMAX\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 1\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/1/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/1/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 2,\n                \"created\": \"2025-09-12T10:32:53.297700Z\",\n                \"name\": \"KGF 2\",\n                \"description\": \"KGF Franchise Movie\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:32:53.296699Z\",\n                    \"name\": \"Rangashankara\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 2\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/2\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/2\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/2/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/2/organizer\"\n                    }\n                }\n            },\n            {\n                \"resourceId\": 3,\n                \"created\": \"2025-09-12T10:33:07.400670Z\",\n                \"name\": \"KGF 3\",\n                \"description\": \"KGF Franchise Movie\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"zoneId\": \"US/Central\",\n                \"started\": null,\n                \"venue\": {\n                    \"created\": \"2025-09-12T10:33:07.400670Z\",\n                    \"name\": \"Miraj Cinemas\",\n                    \"streetAddress\": \"No. 56\",\n                    \"streetAddress2\": \"12th Main, J.P. Nagar\",\n                    \"city\": \"Bangalore\",\n                    \"state\": \"Karnataka\",\n                    \"country\": \"India\",\n                    \"postalCode\": \"560001\",\n                    \"resourceId\": 3\n                },\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/3\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/3\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/3/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/3/organizer\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/search/findByDescriptionAndZoneId?description=KGF%20Franchise%20Movie&zoneId=US/Central&page=0&size=20\"\n        }\n    },\n    \"page\": {\n        \"size\": 20,\n        \"totalElements\": 3,\n        \"totalPages\": 1,\n        \"number\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "11 - Event Kickoff",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/start/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"start",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "11 - Event Kickoff",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/start/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"start",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 11:21:22 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "\"KGF 1 has started\""
+				}
+			]
+		},
+		{
+			"name": "12 - Check In",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/checkin/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"checkin",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "12 - Check In",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/checkin/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"checkin",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 11:36:10 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T10:33:36.183125Z\",\n    \"name\": \"John Wick\",\n    \"email\": \"johnwick@yahoo.com\",\n    \"checkedIn\": true,\n    \"resourceId\": 1,\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/participants/1\"\n        },\n        \"participant\": {\n            \"href\": \"http://localhost:8080/participants/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/participants/1/event\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "13 - Projections (partial)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events?projection=partial",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events"
+					],
+					"query": [
+						{
+							"key": "projection",
+							"value": "partial"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "13 - Projections (partial)",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events?projection=partial",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							],
+							"query": [
+								{
+									"key": "projection",
+									"value": "partial"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 11:46:30 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"name\": \"KGF 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"created\": \"2025-09-12T10:32:53.297700Z\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/2\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/2{?projection}\",\n                        \"templated\": true\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/2/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/2/organizer\"\n                    }\n                }\n            },\n            {\n                \"name\": \"KGF 3\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"created\": \"2025-09-12T10:33:07.400670Z\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/3\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/3{?projection}\",\n                        \"templated\": true\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/3/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/3/organizer\"\n                    }\n                }\n            },\n            {\n                \"name\": \"KGF 1\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"created\": \"2025-09-12T10:32:37.481910Z\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/1{?projection}\",\n                        \"templated\": true\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/1/participants\"\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/1/organizer\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events?projection=partial\"\n        },\n        \"profile\": {\n            \"href\": \"http://localhost:8080/profile/events\"\n        },\n        \"search\": {\n            \"href\": \"http://localhost:8080/events/search\"\n        }\n    },\n    \"page\": {\n        \"size\": 20,\n        \"totalElements\": 3,\n        \"totalPages\": 1,\n        \"number\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "15 - Excerpts (collections)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "15 - Excerpts (collections)",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 11:59:25 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"_embedded\": {\n        \"events\": [\n            {\n                \"name\": \"KGF 2\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"created\": \"2025-09-12T10:32:53.297700Z\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/2\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/2{?projection}\",\n                        \"templated\": true\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/2/organizer\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/2/participants\"\n                    }\n                }\n            },\n            {\n                \"name\": \"KGF 3\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"created\": \"2025-09-12T10:33:07.400670Z\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/3\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/3{?projection}\",\n                        \"templated\": true\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/3/organizer\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/3/participants\"\n                    }\n                }\n            },\n            {\n                \"name\": \"KGF 1\",\n                \"startTime\": \"2025-09-14T19:30:00+05:30\",\n                \"endTime\": \"2025-09-14T22:30:00+05:30\",\n                \"created\": \"2025-09-12T10:32:37.481910Z\",\n                \"_links\": {\n                    \"self\": {\n                        \"href\": \"http://localhost:8080/events/1\"\n                    },\n                    \"event\": {\n                        \"href\": \"http://localhost:8080/events/1{?projection}\",\n                        \"templated\": true\n                    },\n                    \"organizer\": {\n                        \"href\": \"http://localhost:8080/events/1/organizer\"\n                    },\n                    \"participants\": {\n                        \"href\": \"http://localhost:8080/events/1/participants\"\n                    }\n                }\n            }\n        ]\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events\"\n        },\n        \"profile\": {\n            \"href\": \"http://localhost:8080/profile/events\"\n        },\n        \"search\": {\n            \"href\": \"http://localhost:8080/events/search\"\n        }\n    },\n    \"page\": {\n        \"size\": 20,\n        \"totalElements\": 3,\n        \"totalPages\": 1,\n        \"number\": 0\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "16 - Excerpts (non-collections)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "16 - Excerpts (non-collections)",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 12:01:20 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"resourceId\": 1,\n    \"created\": \"2025-09-12T10:32:37.481910Z\",\n    \"name\": \"KGF 1\",\n    \"description\": \"KGF Franchise Movie\",\n    \"startTime\": \"2025-09-14T19:30:00+05:30\",\n    \"endTime\": \"2025-09-14T22:30:00+05:30\",\n    \"zoneId\": \"US/Central\",\n    \"started\": true,\n    \"venue\": {\n        \"created\": \"2025-09-12T10:32:37.471887Z\",\n        \"name\": \"PVR IMAX\",\n        \"streetAddress\": \"No. 56\",\n        \"streetAddress2\": \"12th Main, J.P. Nagar\",\n        \"city\": \"Bangalore\",\n        \"state\": \"Karnataka\",\n        \"country\": \"India\",\n        \"postalCode\": \"560001\",\n        \"resourceId\": 1\n    },\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/events/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/events/1{?projection}\",\n            \"templated\": true\n        },\n        \"organizer\": {\n            \"href\": \"http://localhost:8080/events/1/organizer\"\n        },\n        \"participants\": {\n            \"href\": \"http://localhost:8080/events/1/participants\"\n        }\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "17 - Checkout",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/events/checkout/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"events",
+						"checkout",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "17 - Checkout",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/events/checkout/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"events",
+								"checkout",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Vary",
+							"value": "Origin"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Method"
+						},
+						{
+							"key": "Vary",
+							"value": "Access-Control-Request-Headers"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/hal+json"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 12 Sep 2025 13:23:51 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"created\": \"2025-09-12T10:33:36.183125Z\",\n    \"name\": \"John Wick\",\n    \"email\": \"johnwick@yahoo.com\",\n    \"checkedIn\": false,\n    \"resourceId\": 1,\n    \"_links\": {\n        \"self\": {\n            \"href\": \"http://localhost:8080/participants/1\"\n        },\n        \"participant\": {\n            \"href\": \"http://localhost:8080/participants/1\"\n        },\n        \"event\": {\n            \"href\": \"http://localhost:8080/participants/1/event{?projection}\",\n            \"templated\": true\n        }\n    }\n}"
+				}
+			]
+		}
+	]
+}
