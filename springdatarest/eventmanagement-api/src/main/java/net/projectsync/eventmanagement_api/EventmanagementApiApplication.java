@@ -13,7 +13,7 @@ public class EventmanagementApiApplication {
 }
 
 /**
- * Refer Postman collection at root path of this project
+ * Refer Entity Mappings and Postman collection at root path of this project
  */
 
 /**
