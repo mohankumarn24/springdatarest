@@ -10,7 +10,7 @@ public class Employee {
 
 	// any field annotated with @Id will NOT be exposed as per REST API principles
 	@Id
-	@GeneratedValue(strategy = GenerationType.AUTO)
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
 	private String firstName;
 	private String lastName;
